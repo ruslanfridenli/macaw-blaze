@@ -39,3 +39,4 @@
 - patch 38 — macaw blaze — memecoin radar
 - patch 39 — macaw blaze — memecoin radar
 - patch 40 — macaw blaze — memecoin radar
+- patch 41 — macaw blaze — memecoin radar
