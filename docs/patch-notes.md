@@ -70,3 +70,4 @@
 - patch 69 — macaw blaze — memecoin radar
 - patch 70 — macaw blaze — memecoin radar
 - patch 75 — macaw blaze — memecoin radar
+- patch 78 — macaw blaze — memecoin radar
