@@ -50,3 +50,4 @@
 - patch 49 — macaw blaze — memecoin radar
 - patch 50 — macaw blaze — memecoin radar
 - patch 51 — macaw blaze — memecoin radar
+- patch 52 — macaw blaze — memecoin radar
