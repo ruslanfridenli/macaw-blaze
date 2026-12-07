@@ -10,3 +10,4 @@
 - patch 9 — macaw blaze — memecoin radar
 - patch 10 — macaw blaze — memecoin radar
 - patch 11 — macaw blaze — memecoin radar
+- patch 12 — macaw blaze — memecoin radar
