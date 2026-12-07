@@ -22,3 +22,4 @@
 - patch 21 — macaw blaze — memecoin radar
 - patch 22 — macaw blaze — memecoin radar
 - patch 23 — macaw blaze — memecoin radar
+- patch 24 — macaw blaze — memecoin radar
